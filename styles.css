@@ -1,65 +1,206 @@
-/* 1. The Pitch Background */
+/* ========================================================= */
+/* GLOBAL BASE STYLES                                        */
+/* ========================================================= */
 body {
-    background-color: #0a1f0a; /* Darkest green */
-    /* This creates a subtle grass-like gradient */
-    background-image: radial-gradient(circle at center, #143314 0%, #0a1f0a 100%);
+    background-color: #0b111a;
+    background: radial-gradient(circle at center, #162438 0%, #0b111a 100%);
     color: #ffffff;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Arial Black', 'Arial Bold', Gadget, sans-serif;
     min-height: 100vh;
 }
 
-/* 2. Custom Navbar Styling */
 .navbar {
-    border-bottom: 2px solid #00ff85; /* Premier League Green */
     background-color: #000000 !important;
+    border-bottom: 2px solid #3a4b63;
 }
 
 .navbar-brand {
     font-weight: bold;
-    color: #00ff85 !important;
+    color: #ffffff !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ========================================================= */
+/* TABLE BASE STYLES                                         */
+/* ========================================================= */
+.table {
+    border-radius: 0px;
+    overflow: hidden;
+    margin-top: 20px;
+    border: none;
+    font-size: 0.95rem;
+}
+
+/* Header Styling */
+.table thead th {
+    border-top: 1px solid #4a5d78 !important;
+    border-bottom: 1px solid #4a5d78 !important;
+    color: #a0aec0 !important;
+    text-transform: uppercase;
+    background-color: #0d141f !important;
+}
+
+/* Cells Base Styling */
+.table td, .table th {
+    border: none !important;
+    padding: 10px;
+    font-weight: bold;
+    vertical-align: middle;
+    color: #ffffff !important;
+}
+
+/* Alignment */
+.table th:nth-child(1), .table td:nth-child(1) { text-align: left; }
+.table th:nth-child(2), .table td:nth-child(2) { text-align: left; width: 45%; } 
+.table th, .table td { text-align: center; }
+.table th:nth-child(3), .table td:nth-child(3) { font-size: 1.1rem; padding-left: 20px; }
+
+/* Default Alternating Dark Rows (For Player Tables & Non-Zone Rows) */
+.table tbody tr:nth-of-type(odd) td {
+    background-color: rgba(18, 27, 43, 0.95) !important;
+}
+.table tbody tr:nth-of-type(even) td {
+    background-color: rgba(13, 20, 31, 0.95) !important;
+}
+
+/* ========================================================= */
+/* QUALIFICATION ZONES (Class-Based)                         */
+/* ========================================================= */
+
+/* Champions League (Blue) */
+tr.zone-ucl td {
+    background: linear-gradient(90deg, rgba(23, 62, 107, 0.9) 0%, rgba(13, 31, 56, 0.9) 100%) !important;
+}
+tr.zone-ucl {
+    border-left: 5px solid #2eafff !important;
+}
+
+/* Europa League (Red) */
+tr.zone-uel td {
+    background: linear-gradient(90deg, rgba(122, 28, 28, 0.9) 0%, rgba(69, 15, 15, 0.9) 100%) !important;
+}
+tr.zone-uel {
+    border-left: 5px solid #ff4242 !important;
+}
+
+/* Conference League (Lime Green) */
+tr.zone-uecl td {
+    background: linear-gradient(90deg, rgba(28, 100, 35, 0.9) 0%, rgba(15, 50, 18, 0.9) 100%) !important;
+}
+tr.zone-uecl {
+    border-left: 5px solid #32cd32 !important;
+}
+
+/* Relegation (Dark Red/Burgundy) */
+tr.zone-relegation td {
+    background: linear-gradient(90deg, rgba(80, 20, 20, 0.9) 0%, rgba(40, 10, 10, 0.9) 100%) !important;
+}
+tr.zone-relegation {
+    border-left: 5px solid #d93838 !important;
+}
+
+/* ========================================================= */
+/* 1ST PLACE HIGHLIGHT (GREEN TEXT FOR ROW 1)                 */
+/* ========================================================= */
+.table tbody tr:first-child td,
+.table tbody tr:first-child td a,
+.table tbody tr:first-child td span {
+    color: #2effa8 !important;
+    text-shadow: 0 0 8px rgba(46, 255, 168, 0.6) !important;
+}
+
+/* Hover Accent */
+.table-hover tbody tr:hover td,
+.table-hover tbody tr:hover td a,
+.table-hover tbody tr:hover td span {
+    background: linear-gradient(90deg, #1066a3 0%, #1c99f0 50%, #1066a3 100%) !important;
+    color: #ffffff !important;
+}
+
+/* Menu & Buttons */
+.bg-light {
+    background: linear-gradient(135deg, rgba(29, 44, 71, 0.9) 0%, rgba(13, 20, 31, 0.9) 100%) !important;
+    border: 1px solid #4a5d78;
+    color: #ffffff;
+    border-radius: 0px;
+}
+
+.btn-danger {
+    background-color: #8b1818;
+    border: 1px solid #b32d2d;
+    font-weight: bold;
     text-transform: uppercase;
 }
 
-/* 3. Table Customization to match your screenshot */
-.table {
-    border-radius: 10px;
-    overflow: hidden;
-    background-color: #1a1a1a;
-}
-
-/* Hover effect to mimic a high-end sports app */
-.table-hover tbody tr:hover {
-    background-color: #252525 !important;
-    transition: 0.3s;
-}
-
-/* 4. The "Hero" section from your home page */
-.bg-light {
-    background-color: rgba(255, 255, 255, 0.05) !important;
-    border: 1px solid rgba(0, 255, 133, 0.2);
-    color: white;
-}
-
-/* 5. Custom Button (Liverpool Red / PL Green) */
-.btn-danger {
-    background-color: #C8102E; /* Liverpool Red */
-    border: none;
-}
-
-.btn-danger:hover {
-    background-color: #a00d25;
-}
-
-/* 6. Form Styling for the Fan Zone */
 .form-control, .form-select {
-    background-color: #2a2a2a;
-    border: 1px solid #444;
+    background-color: #0d141f;
+    border: 1px solid #4a5d78;
     color: white;
+    border-radius: 0;
 }
 
-.form-control:focus {
-    background-color: #333;
-    color: white;
-    border-color: #00ff85;
-    box-shadow: 0 0 0 0.25rem rgba(0, 255, 133, 0.25);
+/* ========================================================= */
+/* STANDINGS LEGEND                                          */
+/* ========================================================= */
+
+.legend-container {
+    background-color: rgba(13, 20, 31, 0.95);
+    padding: 12px 20px;
+    border: 1px solid #4a5d78;
+    border-radius: 0px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+.legend-text {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #e2e8f0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Legend Indicator Blocks */
+.legend-box {
+    width: 14px;
+    height: 14px;
+    display: inline-block;
+    border-radius: 0px;
+}
+
+.legend-ucl {
+    background-color: #2eafff;
+    box-shadow: 0 0 6px rgba(46, 175, 255, 0.6);
+}
+
+.legend-uel {
+    background-color: #ff4242;
+    box-shadow: 0 0 6px rgba(255, 66, 66, 0.6);
+}
+
+.legend-uecl {
+    background-color: #32cd32;
+    box-shadow: 0 0 6px rgba(50, 205, 50, 0.6);
+}
+
+.legend-relegation {
+    background-color: #d93838;
+    box-shadow: 0 0 6px rgba(217, 56, 56, 0.6);
+}
+
+/* Club Logo Sizing & Alignment */
+.club-logo {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+/* Player Headshot / Face Cutout Styling */
+.player-photo {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
 }
