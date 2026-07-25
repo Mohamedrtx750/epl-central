@@ -5,10 +5,10 @@
         <meta name="viewport" content="initial-scale=1, width=device-width">
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
         <link href="styles.css" rel="stylesheet">
-        <title>EPL Standings - 2024/25</title>
+        <title>EPL Standings - 2025/26</title>
     </head>
     <body>
-        <!-- Navigation Bar (Same as index.html) -->
+        <!-- Navigation Bar -->
         <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
             <div class="container-fluid">
                 <a class="navbar-brand" href="index.html">EPL Central</a>
@@ -22,53 +22,154 @@
         </nav>
 
         <div class="container mt-5">
-            <h2 class="text-center mb-4">Final League Table 2024/25</h2>
+            <h2 class="text-center mb-4">Final League Table 2025/26</h2>
 
-            <!-- Table Requirement -->
-            <table class="table table-striped table-hover shadow-sm">
-                <thead class="table-dark">
+            <!-- Table -->
+            <table class="table table-hover shadow-sm standings-table">
+                <thead>
                     <tr>
-                    <th>#</th>
-                    <th>Club</th>
-                    <th>PL</th>
-                    <th>W</th>
-                    <th>D</th>
-                    <th>L</th>
-                    <th>+/-</th>
-                    <th>GD</th>
-                    <th>PTS</th>
+                        <th>#</th>
+                        <th>Club</th>
+                        <th>PL</th>
+                        <th>W</th>
+                        <th>D</th>
+                        <th>L</th>
+                        <th>+/-</th>
+                        <th>GD</th>
+                        <th>PTS</th>
                     </tr>
                 </thead>
-                <tbody>
-                <!-- The Champion -->
-                <tr style="border-left: 5px solid #00ff85; background-color: #2a2a2a;">
-                    <td>1</td><td><strong>Liverpool</strong></td><td>38</td><td>25</td><td>9</td><td>4</td><td>86-41</td><td>+45</td><td><strong>84</strong></td>
+                            <tbody>
+                <!-- Champions League Zone (1-5) -->
+                <tr class="zone-ucl">
+                    <td>1</td>
+                    <td><img src="https://resources.premierleague.com/premierleague/badges/70/t3.png" class="club-logo" alt="Arsenal">Arsenal</td>
+                    <td>38</td><td>26</td><td>7</td><td>5</td><td>71-27</td><td>+44</td><td>85</td>
                 </tr>
-                <!-- Champions League -->
-                <tr><td>2</td><td>Arsenal</td><td>38</td><td>20</td><td>14</td><td>4</td><td>69-34</td><td>+35</td><td>74</td></tr>
-                <tr><td>3</td><td>Manchester City</td><td>38</td><td>21</td><td>8</td><td>9</td><td>72-44</td><td>+28</td><td>71</td></tr>
-                <tr><td>4</td><td>Chelsea</td><td>38</td><td>20</td><td>9</td><td>9</td><td>64-43</td><td>+21</td><td>69</td></tr>
-                <!-- European Spots -->
-                <tr><td>5</td><td>Newcastle United</td><td>38</td><td>20</td><td>6</td><td>12</td><td>68-47</td><td>+21</td><td>66</td></tr>
-                <tr><td>6</td><td>Aston Villa</td><td>38</td><td>19</td><td>9</td><td>10</td><td>58-51</td><td>+7</td><td>66</td></tr>
-                <tr><td>7</td><td>Nottingham Forest</td><td>38</td><td>19</td><td>8</td><td>11</td><td>58-46</td><td>+12</td><td>65</td></tr>
+                <tr class="zone-ucl">
+                    <td>2</td>
+                    <td><img src="https://resources.premierleague.com/premierleague/badges/70/t43.png" class="club-logo" alt="Man City">Manchester City</td>
+                    <td>38</td><td>23</td><td>9</td><td>6</td><td>77-35</td><td>+42</td><td>78</td>
+                </tr>
+                <tr class="zone-ucl">
+                    <td>3</td>
+                    <td><img src="https://resources.premierleague.com/premierleague/badges/70/t1.png" class="club-logo" alt="Man Utd">Manchester United</td>
+                    <td>38</td><td>20</td><td>11</td><td>7</td><td>69-50</td><td>+19</td><td>71</td>
+                </tr>
+                <tr class="zone-ucl">
+                    <td>4</td>
+                    <td><img src="https://resources.premierleague.com/premierleague/badges/70/t7.png" class="club-logo" alt="Aston Villa">Aston Villa</td>
+                    <td>38</td><td>19</td><td>8</td><td>11</td><td>56-49</td><td>+7</td><td>65</td>
+                </tr>
+                <tr class="zone-ucl">
+                    <td>5</td>
+                    <td><img src="https://resources.premierleague.com/premierleague/badges/70/t14.png" class="club-logo" alt="Liverpool">Liverpool</td>
+                    <td>38</td><td>17</td><td>9</td><td>12</td><td>63-53</td><td>+10</td><td>60</td>
+                </tr>
+
+                <!-- Europa League Zone (6-7) -->
+                <tr class="zone-uel">
+                    <td>6</td>
+                    <td><img src="https://resources.premierleague.com/premierleague/badges/70/t91.png" class="club-logo" alt="Bournemouth">AFC Bournemouth</td>
+                    <td>38</td><td>13</td><td>18</td><td>7</td><td>58-54</td><td>+4</td><td>57</td>
+                </tr>
+                <tr class="zone-uel">
+                    <td>7</td>
+                    <td><img src="https://media.api-sports.io/football/teams/746.png" class="club-logo" alt="Sunderland" onerror="this.src='https://icons.iconarchive.com/icons/wikipedia/flags/128/GB-ENG-Sunderland-icon.png';">Sunderland</td>
+                    <td>38</td><td>14</td><td>12</td><td>12</td><td>42-48</td><td>-6</td><td>54</td>
+                </tr>
+
+                <!-- Conference League Zone (8) -->
+                <tr class="zone-uecl">
+                    <td>8</td>
+                    <td><img src="https://resources.premierleague.com/premierleague/badges/70/t36.png" class="club-logo" alt="Brighton">Brighton & Hove Albion</td>
+                    <td>38</td><td>14</td><td>11</td><td>13</td><td>52-46</td><td>+6</td><td>53</td>
+                </tr>
+
                 <!-- Mid Table -->
-                <tr><td>8</td><td>Brighton & Hove Albion</td><td>38</td><td>16</td><td>13</td><td>9</td><td>66-59</td><td>+7</td><td>61</td></tr>
-                <tr><td>9</td><td>AFC Bournemouth</td><td>38</td><td>15</td><td>11</td><td>12</td><td>58-46</td><td>+12</td><td>56</td></tr>
-                <tr><td>10</td><td>Brentford</td><td>38</td><td>16</td><td>8</td><td>14</td><td>66-57</td><td>+9</td><td>56</td></tr>
-                <tr><td>11</td><td>Fulham</td><td>38</td><td>15</td><td>9</td><td>14</td><td>54-54</td><td>0</td><td>54</td></tr>
-                <tr><td>12</td><td>Crystal Palace</td><td>38</td><td>13</td><td>14</td><td>11</td><td>51-51</td><td>0</td><td>53</td></tr>
-                <tr><td>13</td><td>Everton</td><td>38</td><td>11</td><td>15</td><td>12</td><td>42-44</td><td>-2</td><td>48</td></tr>
-                <tr><td>14</td><td>West Ham United</td><td>38</td><td>11</td><td>10</td><td>17</td><td>46-62</td><td>-16</td><td>43</td></tr>
-                <tr><td>15</td><td>Manchester United</td><td>38</td><td>11</td><td>9</td><td>18</td><td>44-54</td><td>-10</td><td>42</td></tr>
-                <tr><td>16</td><td>Wolverhampton Wanderers</td><td>38</td><td>12</td><td>6</td><td>20</td><td>54-69</td><td>-15</td><td>42</td></tr>
-                <tr><td>17</td><td>Tottenham Hotspur</td><td>38</td><td>11</td><td>5</td><td>22</td><td>64-65</td><td>-1</td><td>38</td></tr>
-                <!-- Relegation -->
-                <tr class="table-danger" style="color: black;"><td>18</td><td>Leicester City</td><td>38</td><td>6</td><td>7</td><td>25</td><td>33-80</td><td>-47</td><td>25</td></tr>
-                <tr class="table-danger" style="color: black;"><td>19</td><td>Ipswich Town</td><td>38</td><td>4</td><td>10</td><td>24</td><td>36-82</td><td>-46</td><td>22</td></tr>
-                <tr class="table-danger" style="color: black;"><td>20</td><td>Southampton</td><td>38</td><td>2</td><td>6</td><td>30</td><td>26-86</td><td>-60</td><td>12</td></tr>
+                <tr>
+                    <td>9</td>
+                    <td><img src="https://resources.premierleague.com/premierleague/badges/70/t94.png" class="club-logo" alt="Brentford">Brentford</td>
+                    <td>38</td><td>14</td><td>11</td><td>13</td><td>55-52</td><td>+3</td><td>53</td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td><img src="https://resources.premierleague.com/premierleague/badges/70/t8.png" class="club-logo" alt="Chelsea">Chelsea</td>
+                    <td>38</td><td>14</td><td>10</td><td>14</td><td>58-52</td><td>+6</td><td>52</td>
+                </tr>
+                <tr>
+                    <td>11</td>
+                    <td><img src="https://resources.premierleague.com/premierleague/badges/70/t54.png" class="club-logo" alt="Fulham">Fulham</td>
+                    <td>38</td><td>15</td><td>7</td><td>16</td><td>47-51</td><td>-4</td><td>52</td>
+                </tr>
+                <tr>
+                    <td>12</td>
+                    <td><img src="https://resources.premierleague.com/premierleague/badges/70/t4.png" class="club-logo" alt="Newcastle">Newcastle United</td>
+                    <td>38</td><td>14</td><td>7</td><td>17</td><td>53-55</td><td>-2</td><td>49</td>
+                </tr>
+                <tr>
+                    <td>13</td>
+                    <td><img src="https://resources.premierleague.com/premierleague/badges/70/t11.png" class="club-logo" alt="Everton">Everton</td>
+                    <td>38</td><td>13</td><td>10</td><td>15</td><td>47-50</td><td>-3</td><td>49</td>
+                </tr>
+                <tr>
+                    <td>14</td>
+                    <td><img src="https://resources.premierleague.com/premierleague/badges/70/t2.png" class="club-logo" alt="Leeds">Leeds United</td>
+                    <td>38</td><td>11</td><td>14</td><td>13</td><td>49-56</td><td>-7</td><td>47</td>
+                </tr>
+                <tr class="zone-uel">
+                    <td>15</td>
+                    <td><img src="https://resources.premierleague.com/premierleague/badges/70/t31.png" class="club-logo" alt="Crystal Palace">Crystal Palace</td>
+                    <td>38</td><td>11</td><td>12</td><td>15</td><td>41-51</td><td>-10</td><td>45</td>
+                </tr>
+                <tr>
+                    <td>16</td>
+                    <td><img src="https://resources.premierleague.com/premierleague/badges/70/t17.png" class="club-logo" alt="Nottingham Forest">Nottingham Forest</td>
+                    <td>38</td><td>11</td><td>11</td><td>16</td><td>48-51</td><td>-3</td><td>44</td>
+                </tr>
+                <tr>
+                    <td>17</td>
+                    <td><img src="https://resources.premierleague.com/premierleague/badges/70/t6.png" class="club-logo" alt="Tottenham">Tottenham Hotspur</td>
+                    <td>38</td><td>10</td><td>11</td><td>17</td><td>48-57</td><td>-9</td><td>41</td>
+                </tr>
+
+                <!-- Relegation Zone (18-20) -->
+                <tr class="zone-relegation">
+                    <td>18</td>
+                    <td><img src="https://resources.premierleague.com/premierleague/badges/70/t21.png" class="club-logo" alt="West Ham">West Ham United</td>
+                    <td>38</td><td>10</td><td>9</td><td>19</td><td>46-65</td><td>-19</td><td>39</td>
+                </tr>
+                <tr class="zone-relegation">
+                    <td>19</td>
+                    <td><img src="https://resources.premierleague.com/premierleague/badges/70/t90.png" class="club-logo" alt="Burnley">Burnley</td>
+                    <td>38</td><td>4</td><td>10</td><td>24</td><td>38-75</td><td>-37</td><td>22</td>
+                </tr>
+                <tr class="zone-relegation">
+                    <td>20</td>
+                    <td><img src="https://resources.premierleague.com/premierleague/badges/70/t39.png" class="club-logo" alt="Wolves">Wolverhampton Wanderers</td>
+                    <td>38</td><td>3</td><td>11</td><td>24</td><td>27-68</td><td>-41</td><td>20</td>
+                </tr>
             </tbody>
             </table>
+                        <!-- Standings Legend -->
+            <div class="legend-container d-flex flex-wrap align-items-center justify-content-center gap-4 mt-3 mb-5">
+                <div class="legend-item d-flex align-items-center gap-2">
+                    <span class="legend-box legend-ucl"></span>
+                    <span class="legend-text">Champions League</span>
+                </div>
+                <div class="legend-item d-flex align-items-center gap-2">
+                    <span class="legend-box legend-uel"></span>
+                    <span class="legend-text">Europa League</span>
+                </div>
+                <div class="legend-item d-flex align-items-center gap-2">
+                    <span class="legend-box legend-uecl"></span>
+                    <span class="legend-text">Conference League</span>
+                </div>
+                <div class="legend-item d-flex align-items-center gap-2">
+                    <span class="legend-box legend-relegation"></span>
+                    <span class="legend-text">Relegation</span>
+                </div>
+            </div>
         </div>
     </body>
 </html>
